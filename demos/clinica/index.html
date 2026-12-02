@@ -83,8 +83,8 @@ footer a{color:var(--teal);font-weight:700}
 <div class="demo">🔎 Site de demonstração feito pela <b>AG Tech</b> · negócio fictício.<a class="js-agtech" href="#">Quero um site assim →</a></div>
 <header><div class="wrap nav">
   <a href="#" class="brand"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 3c-2-1.4-5.2-1.4-6.8.5C3.6 5.4 4 8.6 5 11c.8 2 1 4.4 1.5 6.5.3 1.4 1 3.5 2 3.5s1.3-2 1.6-3.4c.3-1.4.8-2.6 1.9-2.6s1.6 1.2 1.9 2.6c.3 1.4.6 3.4 1.6 3.4s1.7-2.1 2-3.5c.5-2.1.7-4.5 1.5-6.5 1-2.4 1.4-5.6-.2-7.5C17.2 1.6 14 1.6 12 3z"/></svg></i><span>Sorriso Pleno<small>Odontologia</small></span></a>
-  <nav class="menu"><a href="#tratamentos">Tratamentos</a><a href="#equipe">Equipe</a><a href="#como">Primeira consulta</a><a href="#duvidas">Dúvidas</a></nav>
-  <a class="btn btn-teal js-wa" href="#" style="padding:10px 18px;font-size:14px">Agendar avaliação</a>
+  <nav class="menu"><a href="#tratamentos">Tratamentos</a><a href="#agendar">Agendar</a><a href="#equipe">Equipe</a><a href="#como">Primeira consulta</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn btn-teal" href="#agendar" style="padding:10px 18px;font-size:14px">Agendar avaliação</a>
 </div></header>
 
 <section class="hero"><div class="wrap hero-grid">
@@ -92,7 +92,7 @@ footer a{color:var(--teal);font-weight:700}
     <span class="pill">🦷 Atendimento humanizado e sem dor</span>
     <h1>O sorriso que você quer, com o <span>cuidado</span> que você merece.</h1>
     <p class="lead">Clínica odontológica completa: da limpeza ao implante, com tecnologia moderna e uma equipe que explica cada passo do seu tratamento.</p>
-    <div class="cta"><a class="btn btn-teal js-wa" href="#">Agendar avaliação</a><a class="btn btn-soft" href="#tratamentos">Conhecer tratamentos</a></div>
+    <div class="cta"><a class="btn btn-teal" href="#agendar">Agendar avaliação</a><a class="btn btn-soft" href="#tratamentos">Conhecer tratamentos</a></div>
     <div class="trust"><span>Parcelamos em até 12x</span><span>Urgências no mesmo dia</span><span>Estacionamento</span></div>
   </div>
   <div class="card-hero" aria-hidden="true">
@@ -121,10 +121,15 @@ footer a{color:var(--teal);font-weight:700}
 <section id="como"><div class="wrap">
   <div class="head c"><div class="kicker">Primeira consulta</div><h2>Simples, rápido e sem compromisso</h2></div>
   <div class="steps">
-    <div class="s"><b>Agende pelo WhatsApp</b><p>Escolha o melhor dia e horário em poucos cliques.</p></div>
+    <div class="s"><b>Agende online</b><p>Escolha o dia e o horário no calendário, em poucos cliques.</p></div>
     <div class="s"><b>Avaliação completa</b><p>Examinamos tudo e tiramos as suas dúvidas com calma.</p></div>
     <div class="s"><b>Plano sob medida</b><p>Você recebe o plano de tratamento e as opções de pagamento.</p></div>
   </div>
+</div></section>
+
+<section id="agendar" class="team" style="--ag-accent:#0e9f9a;--ag-on-accent:#ffffff;--ag-card:#ffffff;--ag-line:#dcecef;--ag-text:#0d2b33;--ag-muted:#5b7680;--ag-soft:#f1f8f9"><div class="wrap">
+  <div class="head c"><div class="kicker">Agendamento online</div><h2>Agende sua consulta</h2><p>Escolha o tipo de atendimento, o dia e o horário que preferir.</p></div>
+  <div id="agenda"></div>
 </div></section>
 
 <section id="duvidas" style="padding-top:0"><div class="wrap">
@@ -136,7 +141,7 @@ footer a{color:var(--teal);font-weight:700}
   </div>
 </div></section>
 
-<div class="wrap"><div class="final"><h2>Pronto para cuidar do seu sorriso?</h2><p>Agende sua avaliação agora mesmo pelo WhatsApp.</p><a class="btn js-wa" href="#">Agendar avaliação</a></div></div>
+<div class="wrap"><div class="final"><h2>Pronto para cuidar do seu sorriso?</h2><p>Agende sua avaliação agora mesmo pelo WhatsApp.</p><a class="btn" href="#agendar">Agendar avaliação</a></div></div>
 
 <footer>Sorriso Pleno Odontologia é um negócio fictício. Site de demonstração criado por <a class="js-agtech" href="#">AG Tech</a>.</footer>
 <a class="wa js-wa" href="#" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
@@ -146,5 +151,9 @@ const wa=m=>"https://wa.me/"+AG+"?text="+encodeURIComponent(m);
 document.querySelectorAll(".js-wa").forEach(a=>{a.href=wa("Olá! Vi o site de demonstração da clínica Sorriso Pleno e quero um site assim para o meu negócio.");a.target="_blank";a.rel="noopener"});
 document.querySelectorAll(".js-agtech").forEach(a=>{a.href="../../";});
 </script>
+<script>window.AGENDA={whatsapp:"5593992166397",prefix:"[Teste no site de demonstração da AG Tech] ",step:60,days:45,
+ hours:{0:null,1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,12]},
+ services:[["Avaliação inicial","Gratuita",60],["Limpeza e prevenção","R$ 150",60],["Clareamento (consulta)","R$ 100",60],["Ortodontia (consulta)","R$ 100",60],["Urgência / dor","Consultar",60]]};</script>
+<script src="../agenda.js"></script>
 </body>
 </html>

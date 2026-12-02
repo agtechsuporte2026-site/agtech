@@ -80,8 +80,8 @@ footer a{color:var(--gold2)}
 <div class="demo">🔎 Site de demonstração feito pela <b>AG Tech</b> · negócio fictício.<a class="js-agtech" href="#">Quero um site assim →</a></div>
 <header><div class="wrap nav">
   <a href="#" class="brand"><i>✂</i>Barbearia Brasa</a>
-  <nav class="menu"><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
-  <a class="btn btn-gold js-wa" href="#" style="padding:10px 18px;font-size:14px">Agendar</a>
+  <nav class="menu"><a href="#servicos">Serviços</a><a href="#agendar">Agendar</a><a href="#diferenciais">Diferenciais</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+  <a class="btn btn-gold" href="#agendar" style="padding:10px 18px;font-size:14px">Agendar</a>
 </div></header>
 
 <section class="hero"><div class="wrap hero-grid">
@@ -89,7 +89,7 @@ footer a{color:var(--gold2)}
     <div class="kicker">Barbearia clássica · Desde 2015</div>
     <h1>Corte de respeito.<br><span>Barba no ponto.</span></h1>
     <p class="lead">Atendimento com hora marcada, ambiente confortável e profissionais que entendem o que você quer. Chegou, sentou, saiu outro.</p>
-    <div class="cta"><a class="btn btn-gold js-wa" href="#">📅 Agendar pelo WhatsApp</a><a class="btn btn-line" href="#servicos">Ver serviços e preços</a></div>
+    <div class="cta"><a class="btn btn-gold" href="#agendar">📅 Agendar horário</a><a class="btn btn-line" href="#servicos">Ver serviços e preços</a></div>
     <div class="stats"><div><b>4,9★</b><span>no Google</span></div><div><b>+8 mil</b><span>cortes feitos</span></div><div><b>3</b><span>barbeiros</span></div></div>
   </div>
   <div class="art" aria-hidden="true">
@@ -112,6 +112,11 @@ footer a{color:var(--gold2)}
     <div class="svc"><div><b>Sobrancelha</b><span>Na navalha</span></div><div class="price">R$ 15</div></div>
     <div class="svc"><div><b>Corte infantil</b><span>Até 12 anos</span></div><div class="price">R$ 35</div></div>
   </div>
+</div></section>
+
+<section id="agendar" class="why" style="--ag-accent:#d4a24c;--ag-on-accent:#1b1206;--ag-card:#1d1813;--ag-line:#2e261e;--ag-text:#f4ebe0;--ag-muted:#b3a593;--ag-soft:#17130f"><div class="wrap">
+  <div class="head"><div class="kicker">Agendamento online</div><h2>Marque seu horário</h2><p>Escolha o serviço, o dia e o horário. Leva menos de 1 minuto.</p></div>
+  <div id="agenda"></div>
 </div></section>
 
 <section id="diferenciais" class="why"><div class="wrap">
@@ -143,7 +148,7 @@ footer a{color:var(--gold2)}
 <section class="final"><div class="wrap">
   <h2>Bora dar um trato no visual?</h2>
   <p style="color:var(--muted);margin:12px 0 26px">Escolha o horário e chame a gente no WhatsApp.</p>
-  <a class="btn btn-gold js-wa" href="#">📅 Agendar meu horário</a>
+  <a class="btn btn-gold" href="#agendar">📅 Agendar meu horário</a>
 </div></section>
 
 <footer>Barbearia Brasa é um negócio fictício. Site de demonstração criado por <a class="js-agtech" href="#">AG Tech</a>.</footer>
@@ -154,5 +159,9 @@ const wa=m=>"https://wa.me/"+AG+"?text="+encodeURIComponent(m);
 document.querySelectorAll(".js-wa").forEach(a=>{a.href=wa("Olá! Vi o site de demonstração da Barbearia Brasa e quero um site assim para o meu negócio.");a.target="_blank";a.rel="noopener"});
 document.querySelectorAll(".js-agtech").forEach(a=>{a.href="../../";});
 </script>
+<script>window.AGENDA={whatsapp:"5593992166397",prefix:"[Teste no site de demonstração da AG Tech] ",step:30,days:30,
+ hours:{0:null,1:null,2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[8,18]},
+ services:[["Corte masculino","R$ 40",30],["Barba completa","R$ 30",30],["Corte + barba","R$ 60",60],["Pezinho / acabamento","R$ 15",30],["Sobrancelha","R$ 15",30],["Corte infantil","R$ 35",30]]};</script>
+<script src="../agenda.js"></script>
 </body>
 </html>
