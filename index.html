@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AG Tech | Sites profissionais e Tecnologia em Oriximiná</title>
-<meta name="description" content="AG Tech cria sites profissionais para negócios locais em Oriximiná e região: seu cliente te encontra no Google e chama no WhatsApp. Também oferecemos suporte em informática e redes.">
+<title>AG Tech | Sites profissionais para o seu negócio</title>
+<meta name="description" content="AG Tech cria sites profissionais para negócios de todo o Brasil, com atendimento 100% online: seu cliente te encontra no Google e chama no WhatsApp. Também oferecemos suporte em informática e redes.">
 <meta property="og:title" content="AG Tech | Sites profissionais para o seu negócio">
 <meta property="og:description" content="Seu cliente te acha no Google e chama no WhatsApp. Peça uma demonstração grátis.">
 <meta name="theme-color" content="#070b16">
@@ -213,7 +213,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="tag">🌐 <span>Sites para negócios de <span class="js-city">Oriximiná</span> e região</span></span>
+      <span class="tag">🌐 <span>Sites para negócios de todo o Brasil</span></span>
       <h1>Seu cliente te encontra no <span class="grad-text">Google</span> e chama no <span class="grad-text">WhatsApp</span>.</h1>
       <p class="lead">Criamos sites rápidos, bonitos e feitos para o celular, para o seu negócio passar confiança e receber mais contatos todos os dias.</p>
       <div class="hero-cta">
@@ -226,7 +226,7 @@
       <div class="checks">
         <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Você vê antes de pagar</span>
         <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Pronto em poucos dias</span>
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Atendimento local</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Atendimento 100% online</span>
       </div>
     </div>
 
@@ -349,7 +349,7 @@
     <div class="sec-head" style="margin-bottom:0">
       <span class="tag">Suporte em TI</span>
       <h2>E quando o computador ou a internet falham, a gente resolve</h2>
-      <p>Além dos sites, a AG Tech cuida da tecnologia da sua empresa ou da sua casa: atendimento rápido, seguro e sem complicação.</p>
+      <p>Além dos sites, a AG Tech cuida da tecnologia da sua empresa ou da sua casa: atendimento rápido, seguro e sem complicação. Suporte remoto para todo o Brasil e presencial em Oriximiná-PA.</p>
       <div style="margin-top:28px"><a class="btn btn-ghost js-wa" data-msg="Olá! Preciso de suporte técnico (informática/redes)." href="#">Chamar o suporte →</a></div>
     </div>
     <div class="support-list">
@@ -402,7 +402,7 @@
     <div class="foot-links">
       <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a>
       <a class="js-wa" data-msg="Olá! Vim pelo site da AG Tech." href="#">WhatsApp <span class="js-phone"></span></a>
-      <span>© <span class="js-year"></span> AG Tech · <span class="js-city">Oriximiná</span> - PA</span>
+      <span>© <span class="js-year"></span> AG Tech · Atendimento online em todo o Brasil</span>
     </div>
   </div>
 </footer>
@@ -416,7 +416,6 @@
   const CONFIG = {
     whatsapp: "5593992166397",          // 55 + DDD + número, só dígitos
     telefoneExibido: "(93) 99216-6397",
-    cidade: "Oriximiná",
     instagram: "https://www.instagram.com/agtech.ti/"
   };
   /* ======================================= */
@@ -425,7 +424,6 @@
     a.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
     a.target = "_blank"; a.rel = "noopener";
   });
-  document.querySelectorAll(".js-city").forEach(e => e.textContent = CONFIG.cidade);
   document.querySelectorAll(".js-phone").forEach(e => e.textContent = CONFIG.telefoneExibido);
   document.querySelectorAll(".js-ig").forEach(e => e.href = CONFIG.instagram);
   document.querySelectorAll(".js-year").forEach(e => e.textContent = new Date().getFullYear());
