@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica JK | Prévia de site · AG Tech</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="../../assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111214;--bg2:#17181b;--card:#1c1d21;--line:#2c2d33;--text:#f1ede6;--muted:#a7a196;--acc:#c89b62;--acc2:#e6c08e;--on:#141414;--hero1:#c89b62;--hero2:#5a4126}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}svg{display:block}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+.pv{background:#0b1328;color:#e8eefc;font-size:13px;padding:9px 16px;text-align:center;line-height:1.5}
+.pv b{color:#7dd3fc}.pv a{display:inline-block;margin-left:8px;background:linear-gradient(90deg,#2563ff,#22d3ee);color:#fff;font-weight:700;padding:3px 12px;border-radius:999px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:72px;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:18px;line-height:1.15;min-width:0}
+.brand i{flex:none;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--on);display:grid;place-items:center;font-style:normal;font-size:15px;font-weight:800}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.brand span{overflow:hidden;text-overflow:ellipsis}
+.menu{display:flex;gap:26px;color:var(--muted);font-weight:600;font-size:15px}.menu a:hover{color:var(--acc)}
+@media(max-width:900px){.menu{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:14px;font-weight:700;font-size:15px;transition:transform .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-a{background:var(--acc);color:var(--on);box-shadow:0 12px 26px -12px var(--acc)}
+.btn-l{border:1px solid var(--line);background:var(--card)}
+.btn-sm{padding:10px 16px;font-size:14px}
+@media(max-width:480px){.nav .btn-sm{padding:9px 12px;font-size:13px}.brand small{display:none}.brand{font-size:16px}}
+.hero{padding:72px 0 88px;background:radial-gradient(ellipse 70% 60% at 85% 20%,color-mix(in srgb,var(--acc) 18%,transparent),transparent 65%),var(--bg2);overflow:hidden}
+.hero-g{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--acc);background:var(--card);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.03em;margin:20px 0 18px;font-weight:700}
+h1 em{font-style:italic;color:var(--acc)}
+.lead{color:var(--muted);font-size:18px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.g{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:var(--muted)}
+.g .gl{width:40px;height:40px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;color:#4285f4}
+.g b{color:var(--text)}.g .st{color:#f5b942;letter-spacing:2px}
+.vis{position:relative;aspect-ratio:1;max-width:460px;justify-self:end;width:100%}
+.blob{position:absolute;inset:4%;border-radius:42% 58% 46% 54% / 52% 40% 60% 48%;background:linear-gradient(150deg,var(--hero1),var(--hero2));display:grid;place-items:center;color:var(--on);box-shadow:0 40px 70px -35px var(--hero2)}
+.blob svg{opacity:.95}
+.chip{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:11px 15px;display:flex;align-items:center;gap:10px;font-size:13px;box-shadow:0 18px 40px -24px rgba(0,0,0,.5)}
+.chip b{display:block;font-size:14px}.chip span{color:var(--muted)}.chip .ci{color:var(--acc)}
+.c1{left:0;top:14%}.c2{right:0;bottom:16%}
+@media(max-width:900px){.hero-g{grid-template-columns:1fr}.vis{justify-self:center;max-width:380px}}
+section{padding:88px 0}
+.head{max-width:640px;margin:0 auto 42px;text-align:center}
+.k{color:var(--acc);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.02em;margin-top:8px;font-weight:700}
+.head p{color:var(--muted);margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-44px;position:relative;z-index:2}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:12px;align-items:center;box-shadow:0 24px 50px -36px rgba(0,0,0,.45)}
+.fi{flex:none;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);display:grid;place-items:center}
+.fact b{display:block;font-size:15px;line-height:1.3}.fact span{color:var(--muted);font-size:13px}
+@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}}@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card .ico{width:52px;height:52px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);display:grid;place-items:center}
+.card b{display:block;font-size:18px;margin:16px 0 6px}.card p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}@media(max-width:600px){.cards{grid-template-columns:1fr}}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:16px}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.visit{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.box h3{font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:10px}.box h3 svg{color:var(--acc)}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}.hrs div:last-child{border:0}.hrs span{color:var(--muted)}
+.box .addr{color:var(--muted);margin-bottom:12px}
+.map{border:0;width:100%;height:290px;border-radius:16px;background:var(--bg2)}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.faq{max-width:760px;margin-inline:auto;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--acc);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}details p{color:var(--muted);padding-bottom:18px}
+.final{background:linear-gradient(135deg,var(--hero2),var(--hero1));color:var(--on);border-radius:28px;padding:clamp(32px,6vw,56px);text-align:center}
+.final h2{color:var(--on)}.final p{opacity:.85;margin:10px 0 24px}.final .btn{background:var(--on);color:var(--hero2)}
+footer{margin-top:88px;border-top:1px solid var(--line);padding:30px 0 34px;color:var(--muted);font-size:14px;text-align:center;line-height:1.8}
+footer a{color:var(--acc);font-weight:700}
+.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(37,211,102,.7);z-index:30}
+</style>
+</head>
+<body>
+<div class="pv">🔎 <b>Prévia gratuita</b> criada pela AG Tech para apresentar à Clínica JK. Não é o site oficial.<a href="https://wa.me/5593992166397?text=Ol%C3%A1%20Arthur%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Cl%C3%ADnica%20JK%20e%20quero%20conversar%20sobre%20ela." target="_blank" rel="noopener">Gostei, quero este site →</a></div>
+<header><div class="wrap nav">
+  <a href="#" class="brand"><i>JK</i><span>Clínica JK<small>Transplante capilar e estética facial</small></span></a>
+  <nav class="menu"><a href="#servicos">Procedimentos</a><a href="#agendar">Agendar</a><a href="#visite">Onde estamos</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn btn-a btn-sm" href="#agendar">Agendar</a>
+</div></header>
+
+<section class="hero"><div class="wrap hero-g">
+  <div>
+    <span class="kick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Transplante capilar e estética facial · Marabá - PA</span>
+    <h1>Recupere seus cabelos e a sua <em>autoestima</em>.</h1>
+    <p class="lead">Transplante capilar e cirurgia estética facial em Marabá, com avaliação individual e acompanhamento em cada etapa.</p>
+    <div class="cta"><a class="btn btn-a" href="#agendar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Agendar avaliação</a><a class="btn btn-l" href="https://wa.me/5594992995619?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20JK%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+    <div class="g"><span class="gl">G</span><div><span class="st">★★★★★</span><br><b>5,0 no Google</b> · 108 avaliações</div></div>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <div class="blob"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20c0-8 3-14 7-14s7 6 7 14"/><path d="M9 8c0 4 1 8 1 12M15 8c0 4-1 8-1 12M12 6v14"/></svg></div>
+    <div class="chip c1"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Agende online</b><span>em menos de 1 minuto</span></div></div>
+    <div class="chip c2"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><div><b>5,0 ★ no Google</b><span>108 avaliações</span></div></div>
+  </div>
+</div></section>
+
+<div class="wrap facts"><div class="fact"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div><b>5,0 no Google</b><span>108 avaliações de clientes reais</span></div></div><div class="fact"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><b>Nova Marabá · Ed. Amazon Center</b><span>Marabá - PA</span></div></div><div class="fact"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><b>Agendamento online</b><span>Escolha o dia e o horário em segundos</span></div></div><div class="fact"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></div><div><b>Atendimento no WhatsApp</b><span>Tire dúvidas antes de ir</span></div></div></div>
+
+<section id="servicos"><div class="wrap">
+  <div class="head"><div class="k">Procedimentos</div><h2>O que fazemos por você</h2></div>
+  <div class="cards"><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20c0-8 3-14 7-14s7 6 7 14"/><path d="M9 8c0 4 1 8 1 12M15 8c0 4-1 8-1 12M12 6v14"/></svg></div><b>Transplante capilar</b><p>Técnica para restaurar a densidade dos fios com resultado natural.</p></div><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8c0 7 2.5 12 6 12s6-5 6-12"/><path d="M9 14c1.8 1 4.2 1 6 0"/><path d="M6 8h12"/></svg></div><b>Transplante de barba</b><p>Preenchimento de falhas para uma barba mais cheia.</p></div><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10c3-3 7-3 9 0M13 10c2-2 5-2 7 0"/><path d="M6 15c3 2 9 2 12 0"/></svg></div><b>Transplante de sobrancelha</b><p>Desenho e volume para as sobrancelhas.</p></div><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="11" r="7"/><path d="M9 10h.01M15 10h.01M9.5 14c1.5 1.2 3.5 1.2 5 0"/><path d="M12 18v3"/></svg></div><b>Cirurgia estética facial</b><p>Procedimentos para harmonia e rejuvenescimento do rosto.</p></div><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div><b>Tratamentos capilares</b><p>Cuidados para fortalecer e tratar o couro cabeludo.</p></div><div class="card"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><b>Avaliação individual</b><p>Análise do seu caso e plano personalizado.</p></div></div>
+  <p class="note">Lista de exemplo. No site final entram exatamente os serviços de vocês, com fotos.</p>
+</div></section>
+
+<section id="agendar" class="alt" style="--ag-accent:var(--acc);--ag-on-accent:var(--on);--ag-card:var(--card);--ag-line:var(--line);--ag-text:var(--text);--ag-muted:var(--muted);--ag-soft:var(--bg2)"><div class="wrap">
+  <div class="head"><div class="k">Agendamento online</div><h2>Agende sua avaliação</h2><p>Escolha o serviço, o dia e o horário. A confirmação chega pelo WhatsApp.</p></div>
+  <div id="agenda"></div>
+  <p class="note">Horários conforme o perfil do Google.</p>
+</div></section>
+
+<section id="visite"><div class="wrap">
+  <div class="head"><div class="k">Onde estamos</div><h2>Venha nos visitar</h2></div>
+  <div class="visit">
+    <div class="box"><h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Horário</h3><div class="hrs"><div><b>Segunda</b><span>8h às 18h</span></div><div><b>Terça</b><span>8h às 18h</span></div><div><b>Quarta</b><span>8h às 18h</span></div><div><b>Quinta</b><span>8h às 18h</span></div><div><b>Sexta</b><span>8h às 18h</span></div><div><b>Sábado</b><span>8h às 12h</span></div><div><b>Domingo</b><span>Fechado</span></div></div></div>
+    <div class="box"><h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Endereço</h3><p class="addr">Ed. Amazon Center - Quadra Quatorze FL-26, Lote 01, Sala 213 e 214 - Nova Marabá, Marabá - PA, 68509-094 · <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20JK%20Ed.%20Amazon%20Center%20-%20Quadra%20Quatorze%20FL-26%2C%20Lote%2001%2C%20Sala%20213%20e%20214%20-%20Nova%20Marab%C3%A1%2C%20Marab%C3%A1%20-%20PA%2C%2068509-094" target="_blank" rel="noopener" style="color:var(--acc);font-weight:700">Abrir no Google Maps</a></p>
+      <iframe class="map" src="https://www.google.com/maps?q=Ed.%20Amazon%20Center%20-%20Quadra%20Quatorze%20FL-26%2C%20Lote%2001%2C%20Sala%20213%20e%20214%20-%20Nova%20Marab%C3%A1%2C%20Marab%C3%A1%20-%20PA%2C%2068509-094&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa"></iframe></div>
+  </div>
+</div></section>
+
+<section id="duvidas" style="padding-top:0"><div class="wrap">
+  <div class="head"><div class="k">Dúvidas</div><h2>Perguntas frequentes</h2></div>
+  <div class="faq"><details open><summary>Como funciona a avaliação?</summary><p>Você agenda, conversa com a equipe e recebe a análise do seu caso com as opções de tratamento.</p></details><details><summary>O resultado fica natural?</summary><p>As informações sobre técnica e resultados da clínica entram aqui, com fotos de antes e depois autorizadas.</p></details><details><summary>Quais as formas de pagamento?</summary><p>As condições de pagamento e parcelamento da clínica entram aqui.</p></details></div>
+</div></section>
+
+<div class="wrap"><div class="final"><h2>O primeiro passo é uma avaliação.</h2><p>Agende agora ou fale com a gente pelo WhatsApp.</p><a class="btn" href="#agendar">Agendar avaliação</a></div></div>
+
+<footer>Clínica JK - Transplante Capilar e Cirurgia Estética Facial · Ed. Amazon Center - Quadra Quatorze FL-26, Lote 01, Sala 213 e 214 - Nova Marabá, Marabá - PA, 68509-094<br>Prévia de site criada pela <a href="https://wa.me/5593992166397?text=Ol%C3%A1%20Arthur%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Cl%C3%ADnica%20JK%20e%20quero%20conversar%20sobre%20ela." target="_blank" rel="noopener">AG Tech</a> · Sites & Tecnologia</footer>
+<a class="wa" href="https://wa.me/5594992995619?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20JK%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+<script>window.AGENDA={"whatsapp": "5594992995619", "prefix": "[Teste da prévia do site] ", "step": 60, "days": 30, "hours": {"0": null, "1": [8, 18], "2": [8, 18], "3": [8, 18], "4": [8, 18], "5": [8, 18], "6": [8, 12]}, "services": [["Transplante capilar", "Consultar", 60], ["Transplante de barba", "Consultar", 60], ["Transplante de sobrancelha", "Consultar", 60], ["Cirurgia estética facial", "Consultar", 60], ["Tratamentos capilares", "Consultar", 60], ["Avaliação individual", "Consultar", 60]]};</script>
+<script src="../../demos/agenda.js"></script>
+</body>
+</html>
