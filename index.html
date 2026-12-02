@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AG Tech | Sites profissionais e Tecnologia em Oriximiná</title>
+<meta name="description" content="AG Tech cria sites profissionais para negócios locais em Oriximiná e região: seu cliente te encontra no Google e chama no WhatsApp. Também oferecemos suporte em informática e redes.">
+<meta property="og:title" content="AG Tech | Sites profissionais para o seu negócio">
+<meta property="og:description" content="Seu cliente te acha no Google e chama no WhatsApp. Peça uma demonstração grátis.">
+<meta name="theme-color" content="#070b16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* ====== CONFIGURAÇÃO RÁPIDA ======
+     Cidade, WhatsApp e Instagram estão no topo do <script> no fim do arquivo. */
+  :root{
+    --bg:#070b16; --bg2:#0b1222; --card:#0f1830; --line:#1d2a4a;
+    --text:#e8eefc; --muted:#9aa8c7; --blue:#2f7bff; --cyan:#22d3ee;
+    --grad:linear-gradient(135deg,#2f7bff 0%,#22d3ee 100%);
+    --green:#25d366; --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;cursor:pointer;border:0}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--green);color:#04210f;box-shadow:0 8px 30px -8px rgba(37,211,102,.6)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.02)}
+  .btn-ghost:hover{border-color:var(--blue)}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--cyan);background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.25);padding:6px 14px;border-radius:999px}
+  section{padding:96px 0}
+  .sec-head{max-width:680px;margin-bottom:48px}
+  .sec-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:14px 0 12px}
+  .sec-head p{color:var(--muted);font-size:17px}
+  .center{text-align:center;margin-inline:auto}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(7,11,22,.8);backdrop-filter:blur(12px);border-bottom:1px solid rgba(29,42,74,.6)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+  .logo-mark{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center}
+  .logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:-4px}
+  .menu{display:flex;gap:28px;font-size:15px;color:var(--muted);font-weight:500}
+  .menu a:hover{color:var(--text)}
+  .nav .btn{padding:10px 18px;font-size:14px}
+  @media (max-width:860px){.menu{display:none}}
+
+  /* Hero */
+  .hero{padding:80px 0 96px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-200px -200px auto auto;width:700px;height:700px;background:radial-gradient(circle,rgba(47,123,255,.25),transparent 60%);pointer-events:none}
+  .hero::after{content:"";position:absolute;left:-250px;bottom:-300px;width:600px;height:600px;background:radial-gradient(circle,rgba(34,211,238,.12),transparent 60%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.06;letter-spacing:-.035em;margin:20px 0 20px;font-weight:800}
+  .hero p.lead{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:540px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0 28px}
+  .checks{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--muted);font-size:14px}
+  .checks span{display:flex;align-items:center;gap:8px}
+  .checks svg{color:var(--cyan)}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:48px}}
+
+  /* Device mockup */
+  .devices{position:relative;height:440px}
+  .browser{position:absolute;right:0;top:10px;width:92%;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(47,123,255,.08);overflow:hidden}
+  .bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#0a1226;border-bottom:1px solid var(--line)}
+  .bar i{width:9px;height:9px;border-radius:50%;background:#2a3657}
+  .bar .url{margin-left:10px;flex:1;font-size:11px;color:var(--muted);background:#0f1830;border-radius:6px;padding:4px 10px}
+  .mini{padding:18px}
+  .mini-hero{height:150px;border-radius:10px;background:linear-gradient(120deg,#1a2a52,#0e1b3a);position:relative;overflow:hidden;padding:18px}
+  .mini-hero b{display:block;width:60%;height:14px;border-radius:4px;background:#e8eefc;opacity:.9;margin-bottom:10px}
+  .mini-hero b.s{width:42%;height:10px;opacity:.35}
+  .mini-hero .pill{position:absolute;left:18px;bottom:18px;width:120px;height:30px;border-radius:999px;background:var(--green)}
+  .mini-hero .ph{position:absolute;right:-20px;top:-20px;width:190px;height:190px;border-radius:50%;background:var(--grad);opacity:.35}
+  .mini-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .mini-cards div{height:70px;border-radius:8px;background:#121d3a;border:1px solid var(--line)}
+  .phone{position:absolute;left:0;bottom:0;width:170px;height:330px;border-radius:28px;background:#05080f;border:6px solid #1b2440;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);overflow:hidden;padding:20px 10px 10px}
+  .phone .notch{position:absolute;top:6px;left:50%;transform:translateX(-50%);width:54px;height:10px;border-radius:999px;background:#1b2440}
+  .phone .pscreen{height:100%;border-radius:16px;background:linear-gradient(180deg,#13214a,#0a1226);padding:14px 10px;display:flex;flex-direction:column;gap:8px}
+  .phone .pscreen b{height:9px;border-radius:3px;background:#e8eefc;opacity:.85;width:80%}
+  .phone .pscreen b.s{opacity:.3;width:60%;height:7px}
+  .phone .pscreen .img{height:90px;border-radius:10px;background:var(--grad);opacity:.6;margin:6px 0}
+  .phone .pscreen .wa{margin-top:auto;height:30px;border-radius:999px;background:var(--green)}
+  .float-badge{position:absolute;right:12px;bottom:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.8);font-size:13px}
+  .float-badge .dot{width:36px;height:36px;border-radius:10px;background:rgba(37,211,102,.15);display:grid;place-items:center;color:var(--green)}
+  .float-badge strong{display:block;font-size:14px}
+  .float-badge span{color:var(--muted)}
+  @media (max-width:900px){.devices{height:380px;margin-top:10px}.phone{width:140px;height:280px}}
+  @media (max-width:480px){.devices{height:320px}.float-badge{display:none}.browser{width:100%}}
+
+  /* Pain/benefit strip */
+  .strip{border-block:1px solid var(--line);background:var(--bg2);padding:36px 0}
+  .strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .strip-item{display:flex;gap:14px;align-items:flex-start}
+  .strip-item .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(47,123,255,.12);color:var(--blue);display:grid;place-items:center}
+  .strip-item strong{display:block;font-size:15px}
+  .strip-item span{color:var(--muted);font-size:14px}
+  @media (max-width:900px){.strip-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.strip-grid{grid-template-columns:1fr}}
+
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  @media (max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:border-color .2s,transform .2s;position:relative}
+  .card:hover{border-color:rgba(47,123,255,.6);transform:translateY(-4px)}
+  .card .ic{width:48px;height:48px;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:#fff;margin-bottom:18px}
+  .card h3{font-size:19px;margin-bottom:8px;letter-spacing:-.01em}
+  .card p{color:var(--muted);font-size:15px}
+  .card ul{list-style:none;margin-top:14px;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+  .card ul li::before{content:"✓";color:var(--cyan);font-weight:700;margin-right:8px}
+  .card .ideal{margin-top:16px;font-size:13px;color:var(--text);opacity:.8}
+  .card.feat{border-color:rgba(47,123,255,.6);background:linear-gradient(180deg,rgba(47,123,255,.12),var(--card) 60%)}
+  .card .badge{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;background:var(--grad);color:#fff;padding:4px 10px;border-radius:999px}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+  .step{padding:30px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);position:relative}
+  .step .n{font-size:14px;font-weight:800;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(47,123,255,.15);color:var(--blue);margin-bottom:16px;border:1px solid rgba(47,123,255,.4)}
+  .step h3{font-size:19px;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15px}
+  .step .free{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;color:var(--green);background:rgba(37,211,102,.12);padding:4px 10px;border-radius:999px}
+  @media (max-width:860px){.steps{grid-template-columns:1fr}}
+
+  /* Examples */
+  .examples{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .ex{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line)}
+  .ex .shot{aspect-ratio:16/11;padding:14px;position:relative}
+  .ex .shot .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .ex .shot .top b{font-size:12px;font-weight:800;letter-spacing:.02em}
+  .ex .shot .top i{display:flex;gap:6px}
+  .ex .shot .top i::before,.ex .shot .top i::after{content:"";width:22px;height:5px;border-radius:3px;background:currentColor;opacity:.35}
+  .ex .shot h4{font-size:clamp(16px,1.8vw,20px);line-height:1.15;max-width:75%;letter-spacing:-.02em}
+  .ex .shot small{display:block;opacity:.7;font-size:11px;margin-top:6px;max-width:70%}
+  .ex .shot .cta{position:absolute;left:14px;bottom:14px;font-size:11px;font-weight:700;padding:7px 12px;border-radius:999px}
+  .ex .shot .art{position:absolute;right:14px;bottom:14px;width:38%;aspect-ratio:1;border-radius:14px}
+  .ex .meta{padding:18px 20px;border-top:1px solid var(--line)}
+  .ex .meta strong{display:block}
+  .ex .meta span{color:var(--muted);font-size:14px}
+  .ex1 .shot{background:#16110d;color:#f4e7d6}.ex1 .cta{background:#c8963e;color:#16110d}.ex1 .art{background:radial-gradient(circle at 30% 30%,#c8963e,#4a3420)}
+  .ex2 .shot{background:#f2f8fb;color:#0d3b4f}.ex2 .cta{background:#0ea5a4;color:#fff}.ex2 .art{background:radial-gradient(circle at 30% 30%,#7dd3d8,#0ea5a4)}
+  .ex3 .shot{background:#2b0f0a;color:#ffe9d6}.ex3 .cta{background:#ff7a1a;color:#2b0f0a}.ex3 .art{background:radial-gradient(circle at 30% 30%,#ffb067,#c2410c)}
+  .note{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+  @media (max-width:900px){.examples{grid-template-columns:1fr;max-width:480px;margin-inline:auto}}
+
+  /* IT support */
+  .support{background:var(--bg2);border-block:1px solid var(--line)}
+  .support-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .support-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .support-list div{display:flex;gap:12px;align-items:center;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px;font-weight:500}
+  .support-list svg{flex:none;color:var(--cyan)}
+  @media (max-width:900px){.support-grid{grid-template-columns:1fr}}
+  @media (max-width:480px){.support-list{grid-template-columns:1fr}}
+
+  /* FAQ */
+  .faq{max-width:780px;margin-inline:auto;display:grid;gap:12px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 22px}
+  details[open]{border-color:rgba(47,123,255,.5)}
+  summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;line-height:1;color:var(--blue);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);padding-bottom:20px;font-size:15px}
+
+  /* Final CTA */
+  .final{padding:0 0 96px}
+  .final-box{border-radius:28px;padding:clamp(36px,6vw,64px);text-align:center;background:radial-gradient(ellipse at top,rgba(47,123,255,.35),transparent 70%),var(--card);border:1px solid rgba(47,123,255,.4);position:relative;overflow:hidden}
+  .final-box h2{font-size:clamp(28px,4.4vw,44px);line-height:1.1;letter-spacing:-.025em;max-width:720px;margin:0 auto 16px}
+  .final-box p{color:var(--muted);max-width:560px;margin:0 auto 30px;font-size:17px}
+
+  footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot-links{display:flex;gap:20px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--text)}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 30px -6px rgba(37,211,102,.7);transition:transform .15s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--green);animation:pulse 2s infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.wa-float::after{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="AG Tech início">
+      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16"/><path d="M7.5 14h9"/></svg></span>
+      <span>AG Tech<small>Sites &amp; Tecnologia</small></span>
+    </a>
+    <nav class="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#exemplos">Exemplos</a>
+      <a href="#suporte">Suporte TI</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-wa js-wa" data-msg="Olá! Vim pelo site da AG Tech e quero saber mais." href="#">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+      Fale conosco
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">🌐 <span>Sites para negócios de <span class="js-city">Oriximiná</span> e região</span></span>
+      <h1>Seu cliente te encontra no <span class="grad-text">Google</span> e chama no <span class="grad-text">WhatsApp</span>.</h1>
+      <p class="lead">Criamos sites rápidos, bonitos e feitos para o celular, para o seu negócio passar confiança e receber mais contatos todos os dias.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa js-wa" data-msg="Olá! Quero uma demonstração grátis de site para o meu negócio." href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          Quero uma demonstração grátis
+        </a>
+        <a class="btn btn-ghost" href="#exemplos">Ver exemplos →</a>
+      </div>
+      <div class="checks">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Você vê antes de pagar</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Pronto em poucos dias</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Atendimento local</span>
+      </div>
+    </div>
+
+    <div class="devices" aria-hidden="true">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span class="url">🔒 seunegocio.com.br</span></div>
+        <div class="mini">
+          <div class="mini-hero"><span class="ph"></span><b></b><b class="s"></b><b class="s" style="width:30%"></b><span class="pill"></span></div>
+          <div class="mini-cards"><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="phone"><span class="notch"></span>
+        <div class="pscreen"><b></b><b class="s"></b><div class="img"></div><b class="s"></b><b class="s" style="width:45%"></b><div class="wa"></div></div>
+      </div>
+      <div class="float-badge">
+        <span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span>
+        <div><strong>Novo contato!</strong><span>“Vi seu site, quero agendar”</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div class="strip-item"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><div><strong>Aparece no Google</strong><span>Quem procura “perto de mim” te encontra</span></div></div>
+    <div class="strip-item"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><strong>Feito para celular</strong><span>Abre rápido em qualquer aparelho</span></div></div>
+    <div class="strip-item"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span><div><strong>Botão de WhatsApp</strong><span>O cliente chama com um toque</span></div></div>
+    <div class="strip-item"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><strong>Seguro (HTTPS)</strong><span>Cadeado verde e mais confiança</span></div></div>
+  </div>
+</div>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Serviços</span>
+      <h2>O site certo para o tamanho do seu negócio</h2>
+      <p>Do jeito mais simples ao mais completo. Todos com design profissional, botão de WhatsApp e otimizados para o Google.</p>
+    </div>
+    <div class="cards">
+      <div class="card feat">
+        <span class="badge">Mais pedido</span>
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+        <h3>Landing Page</h3>
+        <p>Uma página completa e direta ao ponto, que transforma visita em contato.</p>
+        <ul><li>Serviços e diferenciais</li><li>Avaliações dos clientes</li><li>Mapa, horário e WhatsApp</li></ul>
+        <p class="ideal">Ideal para: barbearias, salões, oficinas, autônomos</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div>
+        <h3>Site Institucional</h3>
+        <p>Site com várias páginas para apresentar sua empresa com autoridade.</p>
+        <ul><li>Página sobre, serviços e equipe</li><li>Formulário de contato</li><li>Blog opcional</li></ul>
+        <p class="ideal">Ideal para: clínicas, advogados, contadores</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Cardápio e Catálogo Digital</h3>
+        <p>Seus produtos organizados e o pedido chegando direto no WhatsApp.</p>
+        <ul><li>Fotos, preços e categorias</li><li>Link para bio e QR Code</li><li>Fácil de atualizar</li></ul>
+        <p class="ideal">Ideal para: restaurantes, lanchonetes, lojas</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <h3>Site com Agendamento</h3>
+        <p>O cliente escolhe o serviço e o horário sem precisar ligar.</p>
+        <ul><li>Lista de serviços e valores</li><li>Agendamento online ou via WhatsApp</li><li>Menos tempo no telefone</li></ul>
+        <p class="ideal">Ideal para: estética, salões, consultórios</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="tag">Como funciona</span>
+      <h2>Você vê o seu site <span class="grad-text">antes</span> de decidir</h2>
+      <p>Sem compromisso e sem enrolação. Em 3 passos seu negócio está na internet.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Demonstração grátis</h3><p>Montamos uma prévia do site com o nome, os serviços e as informações do seu negócio.</p><span class="free">Grátis</span></div>
+      <div class="step"><div class="n">2</div><h3>Ajustes do seu jeito</h3><p>Você aprova, troca fotos, textos e cores. A gente ajusta até ficar com a sua cara.</p></div>
+      <div class="step"><div class="n">3</div><h3>Site no ar</h3><p>Publicamos com domínio próprio (.com.br), cadeado de segurança e ligado ao seu perfil do Google.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXEMPLOS -->
+<section id="exemplos" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="tag">Exemplos</span>
+      <h2>Um estilo para cada tipo de negócio</h2>
+      <p>Cada site é feito sob medida, com cores e identidade da sua marca.</p>
+    </div>
+    <div class="examples">
+      <div class="ex ex1">
+        <div class="shot"><div class="top"><b>BARBEARIA</b><i></i></div><h4>Corte, barba e estilo no seu horário</h4><small>Agende em segundos pelo WhatsApp</small><span class="cta">Agendar horário</span><span class="art"></span></div>
+        <div class="meta"><strong>Barbearias e salões</strong><span>Visual marcante + agendamento</span></div>
+      </div>
+      <div class="ex ex2">
+        <div class="shot"><div class="top"><b>CLÍNICA</b><i></i></div><h4>Cuidado e confiança para o seu sorriso</h4><small>Atendimento humanizado e moderno</small><span class="cta">Marcar avaliação</span><span class="art"></span></div>
+        <div class="meta"><strong>Clínicas e consultórios</strong><span>Visual limpo que passa confiança</span></div>
+      </div>
+      <div class="ex ex3">
+        <div class="shot"><div class="top"><b>RESTAURANTE</b><i></i></div><h4>Sabor de verdade, direto na sua mesa</h4><small>Veja o cardápio e peça agora</small><span class="cta">Ver cardápio</span><span class="art"></span></div>
+        <div class="meta"><strong>Restaurantes e delivery</strong><span>Cardápio digital + pedido no WhatsApp</span></div>
+      </div>
+    </div>
+    <p class="note">Modelos ilustrativos de estilo. Peça uma demonstração com os dados do seu negócio.</p>
+  </div>
+</section>
+
+<!-- SUPORTE TI -->
+<section id="suporte" class="support">
+  <div class="wrap support-grid">
+    <div class="sec-head" style="margin-bottom:0">
+      <span class="tag">Suporte em TI</span>
+      <h2>E quando o computador ou a internet falham, a gente resolve</h2>
+      <p>Além dos sites, a AG Tech cuida da tecnologia da sua empresa ou da sua casa: atendimento rápido, seguro e sem complicação.</p>
+      <div style="margin-top:28px"><a class="btn btn-ghost js-wa" data-msg="Olá! Preciso de suporte técnico (informática/redes)." href="#">Chamar o suporte →</a></div>
+    </div>
+    <div class="support-list">
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Formatação e otimização</div>
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg>Wi-Fi e roteadores</div>
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Remoção de vírus</div>
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Instalação de programas</div>
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 11 16M15.5 7.5 13 16"/></svg>Redes internas</div>
+      <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>Manutenção de computadores</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="tag">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>A demonstração é grátis mesmo?</summary><p>Sim. Montamos uma prévia do seu site sem custo e sem compromisso. Você só paga se gostar e quiser colocar no ar.</p></details>
+      <details><summary>Quanto tempo leva para ficar pronto?</summary><p>Uma landing page costuma ficar pronta em poucos dias depois que você aprova a demonstração e envia logo, fotos e informações.</p></details>
+      <details><summary>Eu já tenho Instagram. Preciso de site?</summary><p>O Instagram é ótimo para mostrar o dia a dia, mas não aparece bem no Google. O site faz quem pesquisa pelo seu serviço te encontrar e passa mais confiança na hora de fechar.</p></details>
+      <details><summary>Preciso entender de tecnologia?</summary><p>Não. A gente cuida de tudo: domínio, hospedagem, segurança e atualizações. Você só aprova e recebe os contatos.</p></details>
+      <details><summary>Posso pedir alterações depois?</summary><p>Pode. Com o plano de manutenção mensal, ajustes de texto, fotos, preços e horários estão inclusos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <div class="final-box">
+      <span class="tag" style="margin-bottom:18px">Sem compromisso</span>
+      <h2>Quer ver como ficaria o site do <span class="grad-text">seu negócio</span>?</h2>
+      <p>Mande uma mensagem com o nome do seu negócio e a gente prepara uma demonstração grátis.</p>
+      <a class="btn btn-wa js-wa" data-msg="Olá! Quero ver uma demonstração do site para o meu negócio. O nome é: " href="#">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        Pedir minha demonstração
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="logo" style="font-size:17px"><span class="logo-mark" style="width:30px;height:30px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16"/><path d="M7.5 14h9"/></svg></span>AG Tech</div>
+    <div class="foot-links">
+      <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="js-wa" data-msg="Olá! Vim pelo site da AG Tech." href="#">WhatsApp <span class="js-phone"></span></a>
+      <span>© <span class="js-year"></span> AG Tech · <span class="js-city">Oriximiná</span> - PA</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" data-msg="Olá! Vim pelo site da AG Tech e quero saber mais." href="#" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<script>
+  /* ===== CONFIGURAÇÃO: edite só aqui ===== */
+  const CONFIG = {
+    whatsapp: "5593992166397",          // 55 + DDD + número, só dígitos
+    telefoneExibido: "(93) 99216-6397",
+    cidade: "Oriximiná",
+    instagram: "https://www.instagram.com/agtech.ti/"
+  };
+  /* ======================================= */
+  document.querySelectorAll(".js-wa").forEach(a => {
+    const msg = a.dataset.msg || "Olá!";
+    a.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+  document.querySelectorAll(".js-city").forEach(e => e.textContent = CONFIG.cidade);
+  document.querySelectorAll(".js-phone").forEach(e => e.textContent = CONFIG.telefoneExibido);
+  document.querySelectorAll(".js-ig").forEach(e => e.href = CONFIG.instagram);
+  document.querySelectorAll(".js-year").forEach(e => e.textContent = new Date().getFullYear());
+</script>
+</body>
+</html>
