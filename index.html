@@ -146,6 +146,11 @@
   .ex1 .shot{background:#16110d;color:#f4e7d6}.ex1 .cta{background:#c8963e;color:#16110d}.ex1 .art{background:radial-gradient(circle at 30% 30%,#c8963e,#4a3420)}
   .ex2 .shot{background:#f2f8fb;color:#0d3b4f}.ex2 .cta{background:#0ea5a4;color:#fff}.ex2 .art{background:radial-gradient(circle at 30% 30%,#7dd3d8,#0ea5a4)}
   .ex3 .shot{background:#2b0f0a;color:#ffe9d6}.ex3 .cta{background:#ff7a1a;color:#2b0f0a}.ex3 .art{background:radial-gradient(circle at 30% 30%,#ffb067,#c2410c)}
+  .pf{display:block;transition:transform .2s,border-color .2s}
+  .pf:hover{transform:translateY(-4px);border-color:rgba(47,123,255,.6)}
+  .pf-shot{aspect-ratio:16/11;overflow:hidden;background:#0b1222}
+  .pf-shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .pf .meta em{display:block;font-style:normal;color:var(--cyan);font-weight:700;font-size:14px;margin-top:6px}
   .note{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
   @media (max-width:900px){.examples{grid-template-columns:1fr;max-width:480px;margin-inline:auto}}
 
@@ -197,7 +202,7 @@
     <nav class="menu">
       <a href="#servicos">Serviços</a>
       <a href="#como-funciona">Como funciona</a>
-      <a href="#exemplos">Exemplos</a>
+      <a href="#exemplos">Portfólio</a>
       <a href="#suporte">Suporte TI</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
@@ -221,7 +226,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
           Quero uma demonstração grátis
         </a>
-        <a class="btn btn-ghost" href="#exemplos">Ver exemplos →</a>
+        <a class="btn btn-ghost" href="#exemplos">Ver portfólio →</a>
       </div>
       <div class="checks">
         <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Você vê antes de pagar</span>
@@ -321,25 +326,25 @@
 <section id="exemplos" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="tag">Exemplos</span>
-      <h2>Um estilo para cada tipo de negócio</h2>
-      <p>Cada site é feito sob medida, com cores e identidade da sua marca.</p>
+      <span class="tag">Portfólio</span>
+      <h2>Veja sites que a gente faz</h2>
+      <p>Cada site é feito sob medida, com as cores e a identidade da sua marca. Clique e navegue.</p>
     </div>
     <div class="examples">
-      <div class="ex ex1">
-        <div class="shot"><div class="top"><b>BARBEARIA</b><i></i></div><h4>Corte, barba e estilo no seu horário</h4><small>Agende em segundos pelo WhatsApp</small><span class="cta">Agendar horário</span><span class="art"></span></div>
-        <div class="meta"><strong>Barbearias e salões</strong><span>Visual marcante + agendamento</span></div>
-      </div>
-      <div class="ex ex2">
-        <div class="shot"><div class="top"><b>CLÍNICA</b><i></i></div><h4>Cuidado e confiança para o seu sorriso</h4><small>Atendimento humanizado e moderno</small><span class="cta">Marcar avaliação</span><span class="art"></span></div>
-        <div class="meta"><strong>Clínicas e consultórios</strong><span>Visual limpo que passa confiança</span></div>
-      </div>
-      <div class="ex ex3">
-        <div class="shot"><div class="top"><b>RESTAURANTE</b><i></i></div><h4>Sabor de verdade, direto na sua mesa</h4><small>Veja o cardápio e peça agora</small><span class="cta">Ver cardápio</span><span class="art"></span></div>
-        <div class="meta"><strong>Restaurantes e delivery</strong><span>Cardápio digital + pedido no WhatsApp</span></div>
-      </div>
+      <a class="ex pf" href="demos/barbearia/" target="_blank" rel="noopener">
+        <div class="pf-shot"><img src="assets/portfolio-barbearia.png" alt="Site de demonstração de barbearia" loading="lazy"></div>
+        <div class="meta"><strong>Barbearia Brasa</strong><span>Tabela de preços + agendamento no WhatsApp</span><em>Ver site →</em></div>
+      </a>
+      <a class="ex pf" href="demos/clinica/" target="_blank" rel="noopener">
+        <div class="pf-shot"><img src="assets/portfolio-clinica.png" alt="Site de demonstração de clínica odontológica" loading="lazy"></div>
+        <div class="meta"><strong>Sorriso Pleno Odontologia</strong><span>Tratamentos, equipe e agendamento</span><em>Ver site →</em></div>
+      </a>
+      <a class="ex pf" href="demos/restaurante/" target="_blank" rel="noopener">
+        <div class="pf-shot"><img src="assets/portfolio-restaurante.png" alt="Site de demonstração de restaurante" loading="lazy"></div>
+        <div class="meta"><strong>Sabor da Terra</strong><span>Cardápio digital + pedido no WhatsApp</span><em>Ver site →</em></div>
+      </a>
     </div>
-    <p class="note">Modelos ilustrativos de estilo. Peça uma demonstração com os dados do seu negócio.</p>
+    <p class="note">Sites de demonstração com negócios fictícios. Clique para ver funcionando e peça o seu com os dados do seu negócio.</p>
   </div>
 </section>
 

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabor da Terra | Demonstração AG Tech</title>
+<meta name="description" content="Site de demonstração criado pela AG Tech para um restaurante fictício.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="../../assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8ef;--cream:#fbeedb;--line:#f0dcc0;--text:#3a2211;--muted:#86684f;--org:#e2621b;--org2:#f59e0b;--green:#3f7d3a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+.demo{background:linear-gradient(90deg,#1d4ed8,#22d3ee);color:#fff;font-size:13px;text-align:center;padding:8px 16px;font-weight:600}
+.demo a{font-weight:800;text-decoration:underline;margin-left:6px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:70px}
+.brand{font-family:Fraunces,serif;font-weight:800;font-size:26px;color:var(--org)}
+.brand small{display:block;font-family:Nunito;font-size:11px;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-top:-6px}
+.menu{display:flex;gap:26px;font-weight:700;color:var(--muted)}.menu a:hover{color:var(--org)}
+@media(max-width:760px){.menu{display:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:800;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-org{background:var(--org);color:#fff;box-shadow:0 10px 24px -10px rgba(226,98,27,.8)}
+.btn-line{border:2px solid var(--text);color:var(--text)}
+.hero{padding:70px 0 80px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px}
+h1{font-family:Fraunces,serif;font-weight:800;font-size:clamp(42px,6.4vw,76px);line-height:1;letter-spacing:-.02em;margin:18px 0}
+h1 em{font-style:normal;color:var(--org)}
+.lead{font-size:18px;color:var(--muted);max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.info{display:flex;gap:24px;margin-top:28px;flex-wrap:wrap;font-weight:700;font-size:14px}
+.plate{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0 46%,#f3e3cb 46% 50%,#fff 50% 58%,transparent 58%),radial-gradient(circle,var(--org2),var(--org));display:grid;place-items:center;font-size:clamp(90px,14vw,150px);box-shadow:0 40px 60px -30px rgba(120,60,20,.5);position:relative}
+.plate .chip{position:absolute;font-size:15px;font-weight:800;background:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 14px}
+.plate .c1{left:-6%;top:18%}.plate .c2{right:-4%;bottom:16%}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.plate{max-width:360px;margin:20px auto 0;width:100%}}
+section{padding:80px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 36px}
+h2{font-family:Fraunces,serif;font-weight:800;font-size:clamp(34px,5vw,52px);line-height:1.05}
+.head p{color:var(--muted);margin-top:10px}
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.tabs button{font:inherit;font-weight:800;border:2px solid var(--line);background:#fff;color:var(--muted);padding:10px 20px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--text);border-color:var(--text);color:#fff}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.item{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px}
+.item .em{width:70px;height:70px;border-radius:16px;background:var(--cream);display:grid;place-items:center;font-size:36px;flex:none}
+.item b{display:block;font-size:17px}.item span{color:var(--muted);font-size:14px;display:block}
+.item .p{margin-left:auto;font-family:Fraunces,serif;font-weight:800;font-size:22px;color:var(--org);white-space:nowrap}
+.item .add{font-size:13px;font-weight:800;color:var(--green);margin-top:4px;display:inline-block}
+@media(max-width:760px){.menu-list{grid-template-columns:1fr}}
+.how{background:var(--text);color:#fff;border-radius:30px;padding:clamp(30px,5vw,56px);display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.how div b{font-family:Fraunces,serif;font-size:42px;color:var(--org2);display:block;line-height:1}
+.how div strong{display:block;font-size:19px;margin:10px 0 4px}.how div p{opacity:.75;font-size:15px}
+@media(max-width:800px){.how{grid-template-columns:1fr}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
+.box h3{font-family:Fraunces,serif;font-size:26px;margin-bottom:12px}
+.box p{color:var(--muted)}
+.map{min-height:200px;border-radius:16px;background:repeating-linear-gradient(45deg,var(--cream) 0 16px,#f7e6cd 16px 32px);display:grid;place-items:center;color:var(--muted);font-weight:700;text-align:center;padding:16px;margin-top:10px}
+@media(max-width:800px){.visit{grid-template-columns:1fr}}
+footer{padding:30px 0;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+footer a{color:var(--org);font-weight:800}
+.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(37,211,102,.7);z-index:30}
+</style>
+</head>
+<body>
+<div class="demo">🔎 Site de demonstração feito pela <b>AG Tech</b> · negócio fictício.<a class="js-agtech" href="#">Quero um site assim →</a></div>
+<header><div class="wrap nav">
+  <a href="#" class="brand">Sabor da Terra<small>Cozinha regional</small></a>
+  <nav class="menu"><a href="#cardapio">Cardápio</a><a href="#pedir">Como pedir</a><a href="#visite">Visite</a></nav>
+  <a class="btn btn-org js-wa" href="#" style="padding:10px 18px;font-size:14px">Fazer pedido</a>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="tag">🟢 Aberto hoje · delivery e no local</span>
+    <h1>Comida caseira com <em>gostinho de casa de vó.</em></h1>
+    <p class="lead">Pratos regionais feitos na hora, com tempero de verdade. Peça pelo WhatsApp e receba quentinho na sua casa.</p>
+    <div class="cta"><a class="btn btn-org js-wa" href="#">🛵 Pedir pelo WhatsApp</a><a class="btn btn-line" href="#cardapio">Ver cardápio</a></div>
+    <div class="info"><span>⏱ Entrega em ~40 min</span><span>💳 Pix e cartão</span><span>⭐ 4,8 no Google</span></div>
+  </div>
+  <div class="plate" aria-hidden="true">🍛<span class="chip c1">🔥 Feito na hora</span><span class="chip c2">🥗 Porção caprichada</span></div>
+</div></section>
+
+<section id="cardapio" style="padding-top:20px"><div class="wrap">
+  <div class="head"><h2>Cardápio</h2><p>Escolha, toque em “pedir” e mande direto no nosso WhatsApp.</p></div>
+  <div class="tabs" role="tablist">
+    <button class="on" data-cat="pratos">Pratos</button><button data-cat="lanches">Lanches</button><button data-cat="bebidas">Bebidas</button><button data-cat="sobremesas">Sobremesas</button>
+  </div>
+  <div class="menu-list" id="list"></div>
+</div></section>
+
+<section id="pedir"><div class="wrap"><div class="how">
+  <div><b>1</b><strong>Escolha no cardápio</strong><p>Veja fotos, descrição e preço de cada prato.</p></div>
+  <div><b>2</b><strong>Toque em “pedir”</strong><p>O pedido já vai montado para o nosso WhatsApp.</p></div>
+  <div><b>3</b><strong>Receba em casa</strong><p>Ou retire no balcão, como preferir.</p></div>
+</div></div></section>
+
+<section id="visite" style="padding-top:0"><div class="wrap visit">
+  <div class="box"><h3>Horários</h3><p><b>Almoço:</b> todos os dias, 11h às 15h<br><b>Jantar:</b> quinta a domingo, 18h às 22h</p></div>
+  <div class="box"><h3>Onde estamos</h3><div class="map">📍 Aqui entra o mapa do Google<br>com o endereço do restaurante</div></div>
+</div></section>
+
+<footer>Sabor da Terra é um negócio fictício. Site de demonstração criado por <a class="js-agtech" href="#">AG Tech</a>.</footer>
+<a class="wa js-wa" href="#" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+<script>
+const AG="5593992166397";
+const wa=m=>"https://wa.me/"+AG+"?text="+encodeURIComponent(m);
+const MENU={
+ pratos:[["🍛","Galinha caipira","Com arroz, feijão e farofa","R$ 32"],["🐟","Peixe frito","Com baião e salada","R$ 38"],["🥩","Carne de sol","Com macaxeira e vinagrete","R$ 42"],["🍲","Feijoada da casa","Sábados · serve 1 pessoa","R$ 36"]],
+ lanches:[["🍔","X-Tudo","Pão, carne, ovo, bacon e salada","R$ 24"],["🌭","Cachorro-quente","Molho da casa e batata palha","R$ 15"],["🥪","Misto quente","Pão de forma, queijo e presunto","R$ 10"],["🍟","Porção de batata","Serve 2 pessoas","R$ 20"]],
+ bebidas:[["🥤","Refrigerante lata","350 ml","R$ 6"],["🧃","Suco natural","Cupuaçu, acerola ou maracujá","R$ 9"],["💧","Água mineral","500 ml","R$ 4"],["☕","Café coado","Na hora","R$ 4"]],
+ sobremesas:[["🍮","Pudim de leite","Fatia","R$ 9"],["🍫","Brigadeiro de colher","Pote 200 ml","R$ 10"],["🍨","Açaí 500 ml","Com 2 acompanhamentos","R$ 18"],["🥧","Torta do dia","Pergunte o sabor","R$ 11"]]
+};
+const list=document.getElementById("list");
+function show(cat){
+  list.innerHTML=MENU[cat].map(([e,n,d,p])=>`<div class="item"><div class="em">${e}</div><div><b>${n}</b><span>${d}</span><a class="add" target="_blank" rel="noopener" href="${wa("Olá! Vi o site de demonstração do Sabor da Terra e quero um site assim para o meu negócio.")}">+ pedir</a></div><div class="p">${p}</div></div>`).join("");
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.cat===cat));
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.cat));
+show("pratos");
+document.querySelectorAll(".js-wa").forEach(a=>{a.href=wa("Olá! Vi o site de demonstração do Sabor da Terra e quero um site assim para o meu negócio.");a.target="_blank";a.rel="noopener"});
+document.querySelectorAll(".js-agtech").forEach(a=>{a.href="../../";});
+</script>
+</body>
+</html>
