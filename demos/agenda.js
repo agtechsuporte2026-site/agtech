@@ -2,7 +2,7 @@
    Uso: <div id="agenda"></div> + window.AGENDA = {...} antes de carregar este arquivo.
    Configuração:
      services: [["Nome", "R$ 40", 30], ...]   (nome, preço, duração em minutos)
-     hours:    {0:null, 1:[9,18], ...}        (0=domingo … 6=sábado; null = fechado)
+     hours:    {0:null, 1:[9,18], 2:[[9,12],[14,18]], ...}  (0=domingo … 6=sábado; null = fechado; vários períodos permitidos)
      step:     30                             (intervalo entre horários, em minutos)
      days:     30                             (quantos dias à frente pode agendar)
      whatsapp: "5593999999999"
@@ -58,8 +58,9 @@
   function allowedDay(d) { return d >= today && d <= last && !!C.hours[d.getDay()]; }
   function slots(d) {
     const h = C.hours[d.getDay()]; if (!h) return [];
+    const ranges = Array.isArray(h[0]) ? h : [h];   /* aceita [9,18] ou [[9,12],[14,18]] */
     const dur = S.svc ? S.svc[2] : C.step, out = [], now = new Date();
-    for (let m = h[0] * 60; m + dur <= h[1] * 60; m += C.step) {
+    for (const r of ranges) for (let m = r[0] * 60; m + dur <= r[1] * 60; m += C.step) {
       const t = new Date(d); t.setHours(0, m, 0, 0);
       if (t - now > 30 * 60000) out.push(pad(Math.floor(m / 60)) + ":" + pad(m % 60));
     }
