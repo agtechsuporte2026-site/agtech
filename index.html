@@ -8,6 +8,9 @@
 <meta property="og:title" content="AG Tech | Sites profissionais para o seu negócio">
 <meta property="og:description" content="Seu cliente te acha no Google e chama no WhatsApp. Peça uma demonstração grátis.">
 <meta name="theme-color" content="#070b16">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/logo-1080.png">
+<meta property="og:image" content="https://agtechsuporte2026-site.github.io/agtech/assets/logo-1080.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -43,7 +46,7 @@
   header{position:sticky;top:0;z-index:50;background:rgba(7,11,22,.8);backdrop-filter:blur(12px);border-bottom:1px solid rgba(29,42,74,.6)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
-  .logo-mark{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center}
+  .logo-mark{width:38px;height:38px;border-radius:10px;display:block}
   .logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:-4px}
   .menu{display:flex;gap:28px;font-size:15px;color:var(--muted);font-weight:500}
   .menu a:hover{color:var(--text)}
@@ -188,8 +191,8 @@
 <header>
   <div class="wrap nav">
     <a href="#" class="logo" aria-label="AG Tech início">
-      <span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16"/><path d="M7.5 14h9"/></svg></span>
-      <span>AG Tech<small>Sites &amp; Tecnologia</small></span>
+      <img class="logo-mark" src="assets/logo.svg" alt="">
+      <span>AG <span class="grad-text">Tech</span><small>Sites &amp; Tecnologia</small></span>
     </a>
     <nav class="menu">
       <a href="#servicos">Serviços</a>
@@ -395,7 +398,7 @@
 
 <footer>
   <div class="wrap foot">
-    <div class="logo" style="font-size:17px"><span class="logo-mark" style="width:30px;height:30px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 12 4l8 16"/><path d="M7.5 14h9"/></svg></span>AG Tech</div>
+    <div class="logo" style="font-size:17px"><img class="logo-mark" style="width:30px;height:30px" src="assets/logo.svg" alt="">AG Tech</div>
     <div class="foot-links">
       <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a>
       <a class="js-wa" data-msg="Olá! Vim pelo site da AG Tech." href="#">WhatsApp <span class="js-phone"></span></a>
